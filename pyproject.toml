@@ -1,0 +1,4 @@
+[project]
+name = "quret"
+version = "0.1.0"
+description = "quret: compact net utility for ttl bounds (python)"
